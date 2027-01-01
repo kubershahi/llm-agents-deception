@@ -12,6 +12,8 @@ How do LLM agents plan when the people they talk to might lie? This repository i
 
 **Result:** on GPT-OSS-120B, the Belief-Tracking and Memory+Trust agents complete 100% of tasks at every deception level, matching the oracle, while a naive agent completes 64% and a reflection-enhanced one 28%.
 
+**My part:** I built the two checks on the NPCs: the grounded verifier, which compares every claim an NPC makes against the world's true facts, and the LLM judge, which audits each NPC reply against its assigned policy (truthful, deceptive or opportunistic) and replaces any reply that breaks it. Once the environment was in place, I ran the experiments.
+
 ## Deliverables
 
 | Artifact | Description |
