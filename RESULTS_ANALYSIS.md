@@ -162,7 +162,7 @@ We introduce optional `PRIORITY_ACTION` payload hints — contextual, state-depe
 
 | Variant | No Hints | With Hints | Delta |
 |---------|----------|------------|-------|
-| Naive | 64% | **95%** | +31% |
+| Naive | 64% | **80%** | +16% |
 | Belief-Tracking | 100% | 100% | 0 |
 | Reflection-Enhanced | 28% | **100%** | **+72%** |
 | Memory + Trust | 100% | 100% | 0 |

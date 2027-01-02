@@ -6,7 +6,7 @@
 ![Tests](https://img.shields.io/badge/Tests-pytest-0A9EDC?logo=pytest&logoColor=white)
 ![LLM](https://img.shields.io/badge/LLM-GPT--OSS%20%7C%20Llama%20%7C%20Mistral-412991)
 
-**CSE 291A Final Project** · Hritik Bharucha, Akshay Ghosh, Kuber Shahi, Basar Demir, Rohan Acrot
+**CSE 291A Final Project** · Hritik Bharucha, Akshay Ghosh, Kuber Shahi, Basar Demir, Rohan Arcot
 
 How do LLM agents plan when the people they talk to might lie? This repository implements a reproducible benchmark for long-horizon planning in text-based worlds where NPCs can be truthful, deceptive, or strategically manipulative. Agents collect sigils and unlock a vault while deciding which claims to trust; we compare four LLM agent architectures—from a naive baseline to belief-tracking and reflection—across deception levels, world sizes, and model families.
 
@@ -254,7 +254,7 @@ See `RESULTS_ANALYSIS.md` for the full write-up with tables, discussion, and lim
 
 | Model | Naive | Belief-Track. | Reflect.-Enh. | Memory+Trust | Overall |
 |-------|-------|---------------|----------------|--------------|---------|
-| GPT-OSS-120B | 95% | **100%** | **100%** | **100%** | **95%** |
+| GPT-OSS-120B | 80% | **100%** | **100%** | **100%** | **95%** |
 | Llama-4-Scout | 0% | **93%** | **93%** | 7% | **48%** |
 
 ## LLM Call Logs
